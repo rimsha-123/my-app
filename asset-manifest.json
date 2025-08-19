@@ -1,0 +1,34 @@
+{
+  "files": {
+    "main.css": "/my-app/static/css/main.cd20912b.css",
+    "main.js": "/my-app/static/js/main.3c32e15c.js",
+    "static/js/453.ed3810f9.chunk.js": "/my-app/static/js/453.ed3810f9.chunk.js",
+    "static/media/dashb.png": "/my-app/static/media/dashb.38f5f88b91fe7c633ec8.png",
+    "static/media/main.png": "/my-app/static/media/main.8b773fc90480961a3d66.png",
+    "static/media/signup.png": "/my-app/static/media/signup.3e45ed3092d9b643ebcb.png",
+    "static/media/perfume5.jpg": "/my-app/static/media/perfume5.e6f65aaa6d07a83b3699.jpg",
+    "static/media/perfume6.jpg": "/my-app/static/media/perfume6.ac467c74fa39b2740294.jpg",
+    "static/media/Grocery.png": "/my-app/static/media/Grocery.f1108c76620ee4e5870a.png",
+    "static/media/perfume2.jpg": "/my-app/static/media/perfume2.70a6a538c37c879f21d3.jpg",
+    "static/media/Book.png": "/my-app/static/media/Book.e59c48e0e89d00b1fa75.png",
+    "static/media/about.jpg": "/my-app/static/media/about.444e2494a49f99eb3743.jpg",
+    "static/media/Sports.png": "/my-app/static/media/Sports.10f7cbffbf7705d02acb.png",
+    "static/media/download.jpg": "/my-app/static/media/download.b11a476d95fe19cbaa8e.jpg",
+    "static/media/kids.jpg": "/my-app/static/media/kids.47c4e8bba4ef1d9bac8f.jpg",
+    "static/media/perfume4.jpg": "/my-app/static/media/perfume4.2ef51f268a7f052eb2a9.jpg",
+    "static/media/Home.png": "/my-app/static/media/Home.2b563658c6110081a217.png",
+    "static/media/Tech.png": "/my-app/static/media/Tech.8bbbd17f815ec50121b0.png",
+    "static/media/about1.png": "/my-app/static/media/about1.f55feb7448254ed186e8.png",
+    "static/media/perfume1.jpg": "/my-app/static/media/perfume1.dda498a564bf047baba8.jpg",
+    "static/media/Apparellogo.png": "/my-app/static/media/Apparellogo.99597ed437dbba751791.png",
+    "static/media/perfume3.jpg": "/my-app/static/media/perfume3.d1791a15361ded2b9703.jpg",
+    "index.html": "/my-app/index.html",
+    "main.cd20912b.css.map": "/my-app/static/css/main.cd20912b.css.map",
+    "main.3c32e15c.js.map": "/my-app/static/js/main.3c32e15c.js.map",
+    "453.ed3810f9.chunk.js.map": "/my-app/static/js/453.ed3810f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cd20912b.css",
+    "static/js/main.3c32e15c.js"
+  ]
+}
